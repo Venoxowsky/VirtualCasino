@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyTitle>Virtual Casino</AssemblyTitle>
+    <ApplicationIcon>Resources\casino.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\VirtualCasino.Core\VirtualCasino.Core.csproj" />
+    <ProjectReference Include="..\VirtualCasino.Data\VirtualCasino.Data.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Resources\casino.ico">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+</ItemGroup>
+</Project>
